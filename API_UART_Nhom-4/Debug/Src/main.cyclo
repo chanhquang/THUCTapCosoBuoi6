@@ -1,0 +1,11 @@
+../Src/main.c:78:5:main	1
+../Src/main.c:95:6:AppInitCommon	1
+../Src/main.c:122:6:Control_led_ReceiveData	5
+../Src/main.c:154:6:USART6_SendByte	3
+../Src/main.c:168:6:Blink_Led_5Times	3
+../Src/main.c:200:6:Led_Init	1
+../Src/main.c:222:6:Button_Init	1
+../Src/main.c:243:6:Delay_ms	3
+../Src/main.c:259:6:USART6_Init	1
+../Src/main.c:302:6:USART1_Init	1
+../Src/main.c:359:6:USART1_IRQHandler	2

@@ -1,0 +1,10 @@
+2026-05-04 08:23:21,147 [INFO] Activator:176 - 
+
+
+2026-05-04 08:23:21,148 [INFO] Activator:177 - !SESSION log4j initialized
+2026-05-04 08:23:33,172 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-05-04 08:34:14,721 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-05-04 08:34:14,723 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-05-04 08:34:14,723 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-05-04 08:34:14,725 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out
+2026-05-04 08:34:14,729 [ERROR] AdobePublisher:162 - Exception while opening the connection: java.net.SocketTimeoutException: Connect timed out

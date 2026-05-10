@@ -1,0 +1,10 @@
+10:28:08 **** Incremental Build of configuration Debug for project API_UART_Nhom-4 ****
+make -j16 all 
+arm-none-eabi-size  API_UART_Nhom-4.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4268	      8	   1568	   5844	   16d4	API_UART_Nhom-4.elf
+Finished building: default.size.stdout
+ 
+
+10:28:09 Build Finished. 0 errors, 0 warnings. (took 241ms)
+
